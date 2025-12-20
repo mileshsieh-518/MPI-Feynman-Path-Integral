@@ -26,7 +26,7 @@ This program simulates two scenarios:
 ### 1. Free Particle Propagation
 [cite_start]As verified in the simulation, a smaller initial width ($\Delta$) results in a larger momentum uncertainty ($\Delta p$), causing the wave packet to disperse more rapidly[cite: 171, 174].
 
-![Demo](psi_animation_free_particle.gif)
+![Demo](./images/psi_animation_free_particle.gif)
 
 
 ### 2. Effect of Constant Force

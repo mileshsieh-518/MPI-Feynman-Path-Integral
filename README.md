@@ -26,12 +26,12 @@ This program simulates two scenarios:
 ### 1. Free Particle Propagation
 [cite_start]As verified in the simulation, a smaller initial width ($\Delta$) results in a larger momentum uncertainty ($\Delta p$), causing the wave packet to disperse more rapidly[cite: 171, 174].
 
-*(Place your `free_particle.gif` here)*
+/Users/xiezhiyan/Documents/MPI-Feynman-Path-Integral/images/psi_animation_free_particle.gif
 
 ### 2. Effect of Constant Force
 The simulation demonstrates that an external constant force affects the **translational motion** (acceleration) of the packet but does not alter its internal rate of dispersion [cite: 222-224].
 
-*(Place your `constant_force.gif` here)*
+/Users/xiezhiyan/Documents/MPI-Feynman-Path-Integral/images/psi_animation_constant_force.gif
 
 ## Usage
 

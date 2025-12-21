@@ -32,7 +32,7 @@ This program simulates two scenarios:
 ### 2. Effect of Constant Force
 The simulation demonstrates that an external constant force affects the **translational motion** (acceleration) of the packet but does not alter its internal rate of dispersion [cite: 222-224].
 
-/Users/xiezhiyan/Documents/MPI-Feynman-Path-Integral/images/psi_animation_constant_force.gif
+![Demo](./images/psi_animation_constant_force.gif)
 
 ## Usage
 
